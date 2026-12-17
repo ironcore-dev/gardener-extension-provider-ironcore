@@ -22,7 +22,7 @@ workflows:
         - 'docker/metadata-action@v6.2.0'
         - 'docker/setup-buildx-action@v4.4.1'
         - 'docker/setup-qemu-action@v4.4.0'
-        - 'open-component-model/ocm-setup-action@v2.0.0'
+        - 'open-component-model/ocm-setup-action@main'
     '.github/workflows/reuse.yml':
         - 'actions/checkout@v7.0.1'
         - 'fsfe/reuse-action@v6.0.0'
@@ -41,7 +41,7 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/github-script@d746ffe35508b1917358783b479e04febd2b8f71':
+    'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3':
         ref: 'v9.0.0'
         commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
         owner_id: 44036562
@@ -91,14 +91,14 @@ dependencies:
         commit: 'sha1-ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a'
         owner_id: 35628013
         repo_id: 232539879
-    'open-component-model/ocm-setup-action@v2.0.0':
-        ref: 'v2.0.0'
-        commit: 'sha1-585a852942b7fb3a1171c02eeb2d24e8deace9e6'
+    'open-component-model/ocm-setup-action@main':
+        ref: 'main'
+        commit: 'sha1-2db20af411ba3c673a80be0920522cf89a8a02b3'
         owner_id: 102837451
         repo_id: 566883289
         uses:
             - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
-            - 'actions/github-script@d746ffe35508b1917358783b479e04febd2b8f71'
+            - 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3'
     'release-drafter/release-drafter@v7.11.0':
         ref: 'v7.11.0'
         commit: 'sha1-d1a19e60e81a7e650d00a7de9277f87e439117ea'
